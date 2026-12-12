@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagewise - Article Archive</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Pagewise Article Archive</h1>
+    <p class="subtitle">Browse articles by title, author, or category.</p>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search title or author..." />
+      <select id="categorySelect">
+        <option value="All">All Categories</option>
+      </select>
+      <button type="button" id="resetBtn" style="display: none;">Reset</button>
+    </div>
+
+    <p id="statusText" class="status">Loading articles...</p>
+
+    <div id="messageBox" class="message-box" style="display: none;"></div>
+
+    <div id="articleList" class="articles"></div>
+
+    <div id="pagination" class="pagination"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "title": "Modern CSS Grid Layouts for Editorial Publishing",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-11-28",
+    "summary": "How subgrid, container queries, and fluid typography let digital magazines recreate classic print proportions without rigid breakpoints."
+  },
+  {
+    "id": 2,
+    "title": "Zero-Dependency State Sync with the History API",
+    "author": "Marcus Chen",
+    "category": "Engineering",
+    "date": "2026-11-25",
+    "summary": "A practical guide to keeping search queries, filters, and pagination synchronized with browser history using pushState and popstate."
+  },
+  {
+    "id": 3,
+    "title": "Why Slow Journalism Still Wins Reader Trust",
+    "author": "Amara Okafor",
+    "category": "Culture",
+    "date": "2026-11-22",
+    "summary": "In an era of algorithmic feeds, independent publications are thriving by investing in long-form reporting and deliberate pacing."
+  },
+  {
+    "id": 4,
+    "title": "Edge Caching Patterns for Dynamic Web Archives",
+    "author": "Devon Brooks",
+    "category": "Technology",
+    "date": "2026-11-19",
+    "summary": "Exploring stale-while-revalidate strategies and regional cache invalidation to deliver instant archive reads around the globe."
+  },
+  {
+    "id": 5,
+    "title": "The Quiet Mathematics of Ocean Acoustics",
+    "author": "Dr. Priya Nair",
+    "category": "Science",
+    "date": "2026-11-16",
+    "summary": "Deep-sea hydrophone arrays are revealing how whale songs and shipping lanes interact across thousands of kilometers of open water."
+  },
+  {
+    "id": 6,
+    "title": "CSS Color Spaces Beyond sRGB: Designing with OKLCH",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-11-14",
+    "summary": "Perceptually uniform color palettes make accessible contrast ratios predictable across light and dark editorial themes."
+  },
+  {
+    "id": 7,
+    "title": "Debouncing vs. Throttling in Interactive Search UIs",
+    "author": "Lucas Meyer",
+    "category": "Engineering",
+    "date": "2026-11-11",
+    "summary": "Choosing the right rate-limiting technique prevents main-thread jank and unnecessary network requests as datasets scale."
+  },
+  {
+    "id": 8,
+    "title": "Inside the Revival of Independent Print Zines",
+    "author": "Sora Takahashi",
+    "category": "Culture",
+    "date": "2026-11-08",
+    "summary": "Young designers and writers are pairing risograph presses with digital archives to build tactile community spaces."
+  },
+  {
+    "id": 9,
+    "title": "Local-First Software and the Return of User Ownership",
+    "author": "Hannah Lindqvist",
+    "category": "Technology",
+    "date": "2026-11-05",
+    "summary": "CRDTs and IndexedDB enable collaborative web apps that work offline first and sync seamlessly when connectivity returns."
+  },
+  {
+    "id": 10,
+    "title": "Mapping Urban Heat Islands from Orbit",
+    "author": "Dr. Mateo Silva",
+    "category": "Science",
+    "date": "2026-11-02",
+    "summary": "High-resolution thermal satellite imagery helps city planners target tree canopy expansion where neighborhoods need it most."
+  },
+  {
+    "id": 11,
+    "title": "Typography Scales That Breathe on Small Screens",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-10-30",
+    "summary": "Using CSS clamp() and optical sizing axes to maintain comfortable reading measure from compact phones to wide monitors."
+  },
+  {
+    "id": 12,
+    "title": "Accessible Pagination Controls for Screen Readers",
+    "author": "Nadia Al-Mansoor",
+    "category": "Engineering",
+    "date": "2026-10-27",
+    "summary": "How aria-current, live regions, and predictable focus management turn paginated lists into effortless keyboard experiences."
+  },
+  {
+    "id": 13,
+    "title": "How Bookstores Curate Discovery Without Algorithms",
+    "author": "Amara Okafor",
+    "category": "Culture",
+    "date": "2026-10-24",
+    "summary": "Handwritten shelf talkers and thoughtful thematic tables still outperform automated recommendation engines for serendipity."
+  },
+  {
+    "id": 14,
+    "title": "WebAssembly in the Browser: Real-World Case Studies",
+    "author": "Devon Brooks",
+    "category": "Technology",
+    "date": "2026-10-21",
+    "summary": "From audio workstations to client-side search indexes, compiled modules bring near-native speed to standard web pages."
+  },
+  {
+    "id": 15,
+    "title": "Soil Microbiomes and the Future of Resilient Crops",
+    "author": "Dr. Priya Nair",
+    "category": "Science",
+    "date": "2026-10-18",
+    "summary": "Researchers are decoding underground fungal networks that help heirloom grains withstand prolonged summer droughts."
+  },
+  {
+    "id": 16,
+    "title": "CSS Scroll-Driven Animations Without JavaScript",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-10-15",
+    "summary": "Scroll timelines and view timelines let reading progress bars and subtle editorial reveals run smoothly on the compositor thread."
+  },
+  {
+    "id": 17,
+    "title": "Resilient Fetch Patterns: Timeouts, Retries, and Backoff",
+    "author": "Marcus Chen",
+    "category": "Engineering",
+    "date": "2026-10-12",
+    "summary": "Designing graceful error recovery with AbortController and clear retry affordances keeps users informed when networks falter."
+  },
+  {
+    "id": 18,
+    "title": "The Architecture of Quiet Public Libraries",
+    "author": "Claire Beaumont",
+    "category": "Culture",
+    "date": "2026-10-09",
+    "summary": "Acoustic timber ceilings and north-facing clerestories transform modern civic libraries into beloved third places."
+  },
+  {
+    "id": 19,
+    "title": "Passkeys and the Gradual Sunset of Passwords",
+    "author": "Hannah Lindqvist",
+    "category": "Technology",
+    "date": "2026-10-06",
+    "summary": "WebAuthn adoption is reducing phishing risk while challenging product teams to design smoother cross-device recovery flows."
+  },
+  {
+    "id": 20,
+    "title": "Listening to Glacial Melt Beneath Antarctica",
+    "author": "Dr. Henrik Solberg",
+    "category": "Science",
+    "date": "2026-10-03",
+    "summary": "Autonomous underwater gliders are capturing unprecedented measurements of warm currents carving ice shelves from below."
+  },
+  {
+    "id": 21,
+    "title": "Micro-Interactions That Respect Reduced Motion",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-09-29",
+    "summary": "Cross-fades and state indicators can feel crisp and responsive even when users prefer minimal vestibular movement."
+  },
+  {
+    "id": 22,
+    "title": "Understanding URLSearchParams Edge Cases",
+    "author": "Lucas Meyer",
+    "category": "Engineering",
+    "date": "2026-09-26",
+    "summary": "Handling encoded spaces, duplicate keys, and default values cleanly ensures shareable links never break across browsers."
+  },
+  {
+    "id": 23,
+    "title": "Radio Essays and the Intimacy of Audio Storytelling",
+    "author": "Sora Takahashi",
+    "category": "Culture",
+    "date": "2026-09-23",
+    "summary": "Field recordings and unhurried pacing give independent audio documentaries an emotional texture video rarely matches."
+  },
+  {
+    "id": 24,
+    "title": "Open Hardware Laptops Built to Last a Decade",
+    "author": "Tariq Haddad",
+    "category": "Technology",
+    "date": "2026-09-20",
+    "summary": "Modular mainboards, standardized screws, and public schematics are turning repairability into a competitive engineering standard."
+  },
+  {
+    "id": 25,
+    "title": "Why Fireflies Synchronize Across Entire Riverbanks",
+    "author": "Dr. Mateo Silva",
+    "category": "Science",
+    "date": "2026-09-17",
+    "summary": "High-speed camera studies uncover the visual feedback rules allowing thousands of insects to flash in emergent harmony."
+  },
+  {
+    "id": 26,
+    "title": "CSS Container Queries in Component Libraries",
+    "author": "Mei-Ling Zhou",
+    "category": "Design",
+    "date": "2026-09-14",
+    "summary": "Card components can adapt their layout based on parent column width rather than global viewport dimensions."
+  },
+  {
+    "id": 27,
+    "title": "Measuring Perceived Performance in Single-Page Apps",
+    "author": "Nadia Al-Mansoor",
+    "category": "Engineering",
+    "date": "2026-09-11",
+    "summary": "Interaction to Next Paint highlights how synchronous filtering and large DOM updates affect real-world responsiveness."
+  },
+  {
+    "id": 28,
+    "title": "Coffeehouse Culture and Early Scientific Societies",
+    "author": "Claire Beaumont",
+    "category": "Culture",
+    "date": "2026-09-08",
+    "summary": "Seventeenth-century London coffeehouses functioned as informal salons where pamphlets, debates, and experiments collided."
+  },
+  {
+    "id": 29,
+    "title": "Small Language Models Running Directly on Phones",
+    "author": "Devon Brooks",
+    "category": "Technology",
+    "date": "2026-09-05",
+    "summary": "Quantization advances allow private, offline summarization and translation tasks without sending personal notes to the cloud."
+  },
+  {
+    "id": 30,
+    "title": "The Unexpected Physics of Sand Dune Singing",
+    "author": "Dr. Henrik Solberg",
+    "category": "Science",
+    "date": "2026-09-02",
+    "summary": "Uniformly sized silica grains produce resonant low-frequency hums when avalanching down desert slopes."
+  },
+  {
+    "id": 31,
+    "title": "Designing Empty States That Guide Without Scolding",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-08-29",
+    "summary": "Helpful zero-result screens explain why nothing matched and offer one-click paths back to productive browsing."
+  },
+  {
+    "id": 32,
+    "title": "Writing Maintainable Vanilla JavaScript Modules",
+    "author": "Marcus Chen",
+    "category": "Engineering",
+    "date": "2026-08-26",
+    "summary": "Clear state boundaries, pure filtering helpers, and ES modules let small web apps stay fast without heavy frameworks."
+  },
+  {
+    "id": 33,
+    "title": "Night Trains and the Aesthetics of Unhurried Travel",
+    "author": "Amara Okafor",
+    "category": "Culture",
+    "date": "2026-08-23",
+    "summary": "Sleeper routes across Europe are inspiring a new wave of travel essays focused on landscape transitions at dawn."
+  },
+  {
+    "id": 34,
+    "title": "How Content-Addressed Storage Powers Modern Builds",
+    "author": "Tariq Haddad",
+    "category": "Technology",
+    "date": "2026-08-20",
+    "summary": "Cryptographic hashes let distributed build pipelines share artifacts safely and eliminate redundant compilation work."
+  },
+  {
+    "id": 35,
+    "title": "Rewilding Peatlands to Lock Away Centuries of Carbon",
+    "author": "Dr. Priya Nair",
+    "category": "Science",
+    "date": "2026-08-17",
+    "summary": "Restoring water tables in degraded bogs turns major carbon sources back into living, spongy ecosystems."
+  },
+  {
+    "id": 36,
+    "title": "CSS Custom Properties for Multi-Brand Design Tokens",
+    "author": "Mei-Ling Zhou",
+    "category": "Design",
+    "date": "2026-08-14",
+    "summary": "Structuring semantic surface, ink, and accent variables simplifies theme maintenance across sprawling editorial sites."
+  },
+  {
+    "id": 37,
+    "title": "Client-Side Filtering Performance Beyond 10,000 Records",
+    "author": "Lucas Meyer",
+    "category": "Engineering",
+    "date": "2026-08-11",
+    "summary": "Pre-normalizing lowercase strings, debouncing input, and paginating DOM renders keep large catalogs buttery smooth."
+  },
+  {
+    "id": 38,
+    "title": "Why Museum Audio Guides Are Becoming Narrative Podcasts",
+    "author": "Sora Takahashi",
+    "category": "Culture",
+    "date": "2026-08-08",
+    "summary": "Curators are replacing dry numbered descriptions with conversational stories that invite visitors to linger longer."
+  },
+  {
+    "id": 39,
+    "title": "Battery Chemistry Breakthroughs in Sodium-Ion Cells",
+    "author": "Hannah Lindqvist",
+    "category": "Technology",
+    "date": "2026-08-05",
+    "summary": "Abundant materials and cold-weather resilience position sodium-ion packs as strong contenders for grid storage."
+  },
+  {
+    "id": 40,
+    "title": "Decoding Ancient Trade Routes with Ceramic Isotopes",
+    "author": "Dr. Mateo Silva",
+    "category": "Science",
+    "date": "2026-08-02",
+    "summary": "Trace elements trapped inside amphora shards reveal maritime networks spanning the Bronze Age Mediterranean."
+  },
+  {
+    "id": 41,
+    "title": "Editorial Hierarchy: Using Whitespace as a Structural Tool",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-07-29",
+    "summary": "Generous margins and deliberate vertical rhythm help readers scan dense archives without visual fatigue."
+  },
+  {
+    "id": 42,
+    "title": "Testing Browser History Flows Without Flaky Assertions",
+    "author": "Nadia Al-Mansoor",
+    "category": "Engineering",
+    "date": "2026-07-26",
+    "summary": "Verifying popstate handlers, URL normalization, and deep links with deterministic end-to-end browser checks."
+  },
+  {
+    "id": 43,
+    "title": "The Craft of Marginalia and Shared Reading Notes",
+    "author": "Claire Beaumont",
+    "category": "Culture",
+    "date": "2026-07-23",
+    "summary": "From medieval manuscripts to modern web annotations, penciled questions turn solitary reading into dialogue."
+  },
+  {
+    "id": 44,
+    "title": "HTTP/3 and QUIC: Faster Connections on Unstable Wi-Fi",
+    "author": "Devon Brooks",
+    "category": "Technology",
+    "date": "2026-07-20",
+    "summary": "Multiplexed UDP streams eliminate head-of-line blocking when mobile readers switch between cellular towers."
+  },
+  {
+    "id": 45,
+    "title": "How Migratory Birds Sense Earth's Magnetic Field",
+    "author": "Dr. Henrik Solberg",
+    "category": "Science",
+    "date": "2026-07-17",
+    "summary": "Quantum spin interactions inside retinal proteins may let songbirds literally see magnetic inclination lines."
+  },
+  {
+    "id": 46,
+    "title": "CSS Subgrid in Practice: Aligning Article Cards Evenly",
+    "author": "Mei-Ling Zhou",
+    "category": "Design",
+    "date": "2026-07-14",
+    "summary": "Aligning card headlines, summaries, and metadata rows across multi-column grids eliminates ragged card bottoms."
+  },
+  {
+    "id": 47,
+    "title": "Avoiding Memory Leaks in Long-Lived Web Applications",
+    "author": "Marcus Chen",
+    "category": "Engineering",
+    "date": "2026-07-11",
+    "summary": "Cleaning up timers, event listeners, and detached DOM references keeps interactive tabs responsive all day."
+  },
+  {
+    "id": 48,
+    "title": "Analog Synth Manuals as Graphic Design Artifacts",
+    "author": "Sora Takahashi",
+    "category": "Culture",
+    "date": "2026-07-08",
+    "summary": "Seventies instrument booklets combined technical block diagrams with playful illustrations to demystify sound synthesis."
+  },
+  {
+    "id": 49,
+    "title": "Subsea Fiber Cables and the Hidden Map of the Internet",
+    "author": "Tariq Haddad",
+    "category": "Technology",
+    "date": "2026-07-05",
+    "summary": "How specialized cable ships lay and repair armored optical strands across abyssal plains three miles deep."
+  },
+  {
+    "id": 50,
+    "title": "Bioluminescent Fungi Lighting Up Temperate Forests",
+    "author": "Dr. Priya Nair",
+    "category": "Science",
+    "date": "2026-07-02",
+    "summary": "Nighttime expeditions document how glowing mushrooms attract nocturnal insects that disperse their spores."
+  },
+  {
+    "id": 51,
+    "title": "Designing Focus Rings You Actually Want to See",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-06-28",
+    "summary": "Thoughtful focus-visible outlines enhance keyboard clarity while preserving the visual polish of editorial interfaces."
+  },
+  {
+    "id": 52,
+    "title": "Building Predictable Pagination with Edge Clamping",
+    "author": "Lucas Meyer",
+    "category": "Engineering",
+    "date": "2026-06-25",
+    "summary": "When filters shrink a result set or users edit URL query parameters manually, clamping prevents blank dead-end pages."
+  },
+  {
+    "id": 53,
+    "title": "Community Seed Libraries Preserve Regional Flavors",
+    "author": "Amara Okafor",
+    "category": "Culture",
+    "date": "2026-06-22",
+    "summary": "Neighborhood growers borrow packets of heirloom beans and return saved seeds each autumn to keep local varieties alive."
+  },
+  {
+    "id": 54,
+    "title": "Designing Resilient APIs with Idempotency Keys",
+    "author": "Hannah Lindqvist",
+    "category": "Technology",
+    "date": "2026-06-19",
+    "summary": "Safely retrying failed requests without duplicating user actions is essential for reliable distributed systems."
+  },
+  {
+    "id": 55,
+    "title": "Cloud Microphysics: Why Raindrops Have a Speed Limit",
+    "author": "Dr. Mateo Silva",
+    "category": "Science",
+    "date": "2026-06-16",
+    "summary": "Aerodynamic drag flattens falling drops into miniature parachutes before splitting them apart mid-air."
+  },
+  {
+    "id": 56,
+    "title": "CSS Logical Properties for Truly Global Interfaces",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-06-13",
+    "summary": "Replacing left and right spacing rules with inline-start and block-end prepares layouts for multilingual publishing."
+  },
+  {
+    "id": 57,
+    "title": "Progressive Enhancement for Searchable Web Archives",
+    "author": "Nadia Al-Mansoor",
+    "category": "Engineering",
+    "date": "2026-06-10",
+    "summary": "Semantic HTML landmarks, native buttons, and shareable URLs ensure content remains discoverable and reliable."
+  },
+  {
+    "id": 58,
+    "title": "The Forgotten Art of Handwritten Letterpress Posters",
+    "author": "Claire Beaumont",
+    "category": "Culture",
+    "date": "2026-06-07",
+    "summary": "Woodblock type drawers and heavy ink rollers continue to inspire contemporary digital display typography."
+  },
+  {
+    "id": 59,
+    "title": "Zero-Knowledge Proofs Explained for Curious Builders",
+    "author": "Tariq Haddad",
+    "category": "Technology",
+    "date": "2026-06-04",
+    "summary": "Verifying membership or eligibility without exposing underlying personal records opens new privacy-preserving workflows."
+  },
+  {
+    "id": 60,
+    "title": "Deep-Earth Minerals Hint at Ancient Water Cycles",
+    "author": "Dr. Henrik Solberg",
+    "category": "Science",
+    "date": "2026-06-01",
+    "summary": "Microscopic inclusions trapped inside diamonds suggest oceans have cycled through the upper mantle for billions of years."
+  },
+  {
+    "id": 61,
+    "title": "CSS Specificity Layers with @layer for Clean Overrides",
+    "author": "Mei-Ling Zhou",
+    "category": "Design",
+    "date": "2026-05-28",
+    "summary": "Cascade layers end selector-weight wars by organizing reset, base, component, and utility styles explicitly."
+  },
+  {
+    "id": 62,
+    "title": "Card Density and Scanning Speed in Digital Archives",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-05-25",
+    "summary": "Balancing title prominence, author attribution, and two-line summaries helps readers evaluate ten items per page rapidly."
+  },
+  {
+    "id": 63,
+    "title": "Responsive Data Tables vs. Adaptive Card Grids",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-05-22",
+    "summary": "When rich summaries matter more than column comparisons, adaptive cards outperform horizontally scrolling tables."
+  },
+  {
+    "id": 64,
+    "title": "Dark Ink on Warm Paper: Choosing Editorial Surfaces",
+    "author": "Mei-Ling Zhou",
+    "category": "Design",
+    "date": "2026-05-19",
+    "summary": "Subtle warm off-whites reduce glare compared to pure #FFFFFF while keeping serif and sans-serif letterforms razor-sharp."
+  },
+  {
+    "id": 65,
+    "title": "Designing Filter Bars That Stay Calm on Mobile",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-05-16",
+    "summary": "Grouping search inputs, category pills, and active result counts cleanly avoids cramped controls on narrow viewports."
+  },
+  {
+    "id": 66,
+    "title": "CSS :has() Selector Patterns for Interactive Forms",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-05-13",
+    "summary": "Parent styling based on checked pills or focused inputs enables expressive feedback with zero extra classes."
+  },
+  {
+    "id": 67,
+    "title": "Async Error Boundaries Without Framework Magic",
+    "author": "Marcus Chen",
+    "category": "Engineering",
+    "date": "2026-05-10",
+    "summary": "Structuring try/catch around fetch calls so UI panels transition cleanly between loading, error, and hydrated states."
+  },
+  {
+    "id": 68,
+    "title": "Keyboard Shortcuts That Elevate Archive Navigation",
+    "author": "Lucas Meyer",
+    "category": "Engineering",
+    "date": "2026-05-07",
+    "summary": "Pressing slash to focus search and Escape to clear active filters makes power-user browsing effortless."
+  },
+  {
+    "id": 69,
+    "title": "Why URLs Are Still the Most Durable UI Contract",
+    "author": "Nadia Al-Mansoor",
+    "category": "Engineering",
+    "date": "2026-05-04",
+    "summary": "Encoding view state into readable query parameters turns every filter combination into a bookmarkable artifact."
+  },
+  {
+    "id": 70,
+    "title": "The Rise of Tiny Digital Gardens and Personal Wikis",
+    "author": "Amara Okafor",
+    "category": "Culture",
+    "date": "2026-05-01",
+    "summary": "Writers are publishing evergreen notes alongside finished essays to show how ideas evolve over time."
+  },
+  {
+    "id": 71,
+    "title": "How Static Analysis Catches Subtle State Bugs Early",
+    "author": "Devon Brooks",
+    "category": "Technology",
+    "date": "2026-04-28",
+    "summary": "Strict linting and lightweight type checks catch undefined edge cases long before code reaches production."
+  },
+  {
+    "id": 72,
+    "title": "Seagrass Meadows: Underwater Nurseries of the Coast",
+    "author": "Dr. Priya Nair",
+    "category": "Science",
+    "date": "2026-04-25",
+    "summary": "Coastal restoration projects are replanting underwater prairies that shelter juvenile fish and calm storm surges."
+  },
+  {
+    "id": 73,
+    "title": "CSS Print Stylesheets for Long-Form Web Articles",
+    "author": "Mei-Ling Zhou",
+    "category": "Design",
+    "date": "2026-04-22",
+    "summary": "A few thoughtful @media print rules strip away navigation chrome and format web essays cleanly onto physical paper."
+  },
+  {
+    "id": 74,
+    "title": "CSS Accent-Color and Customizing Native Controls",
+    "author": "Julian Ross",
+    "category": "Design",
+    "date": "2026-04-19",
+    "summary": "Modern browsers make it easy to harmonize native inputs and focus indicators with your publication's palette."
+  },
+  {
+    "id": 75,
+    "title": "CSS Typography Tricks for Crisp Numeric Tables",
+    "author": "Elena Vance",
+    "category": "Design",
+    "date": "2026-04-16",
+    "summary": "Using font-variant-numeric: tabular-nums ensures page counters and dates stay aligned without horizontal jitter."
+  }
+]
